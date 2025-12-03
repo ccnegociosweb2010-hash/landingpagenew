@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lançamento Jardim Marajoara - Minha Casa Minha Vida</title>
+
+    <!-- Descrição SEO -->
+    <meta name="description" content="Apartamentos na planta no Jardim Marajoara, financiados pela Caixa, dentro do Minha Casa Minha Vida. Entrada facilitada e ótima localização. Saiba mais!">
+
+    <!-- Fontes / Ícones -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fa;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(to right, #1d3557, #457b9d);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 34px;
+            font-weight: 700;
+            margin: 0 0 10px;
+        }
+
+        header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* FOTO DE DESTAQUE GRANDE */
+        .featured-hero {
+            margin-top: -40px;
+        }
+
+        .featured-hero img {
+            width: 100%;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+            height: 420px;
+            object-fit: cover;
+        }
+
+        /* INFO BOX */
+        .info-box {
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 14px;
+            margin-top: 40px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .info-box h2 {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1d3557;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+
+        .info-item {
+            background: #eef4ff;
+            padding: 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .info-item i {
+            color: #1d63ff;
+            font-size: 22px;
+            min-width: 28px;
+        }
+
+        /* CARROSSEL SWIPER */
+        .swiper {
+            width: 100%;
+            height: 320px;
+            margin-top: 45px;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* TÍTULOS DESTACADOS */
+        .title-highlight {
+            background: #e9f1ff;
+            padding: 18px;
+            border-radius: 14px;
+            margin: 40px 0 20px;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: #0b63ff;
+            font-weight: 700;
+            border-left: 5px solid #0b63ff;
+        }
+
+        /* BOTÃO WHATSAPP */
+        .whatsapp-btn {
+            background: #25d366;
+            color: white;
+            display: block;
+            text-align: center;
+            padding: 18px;
+            border-radius: 12px;
+            font-size: 22px;
+            text-decoration: none;
+            font-weight: 700;
+            margin: 35px auto;
+            max-width: 450px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>NÃO FIQUE DE FORA DOS LANÇAMENTOS MCMV - 2026</h1>
+    <p>Apartamentos em excelente localização – financiamento Caixa Minha Casa Minha Vida</p>
+</header>
+
+<div class="container">
+
+    <!-- FOTO GRANDE DE DESTAQUE -->
+    <div class="featured-hero">
+        <img src="https://www.hexagonal.com.br/wp-content/uploads/2023/12/banner-minha-casa-minha-vida-hexagonal-incorporacao.jpg" alt="Lançamento Minha Casa Minha Vida">
+    </div>
+
+    <!-- INFO DO IMÓVEL -->
+    <div class="info-box">
+        <h2><i class="fa-solid fa-building"></i>Por que este lançamento é perfeito para você?</h2>
+
+        <div class="info-grid">
+
+            <div class="info-item">
+                <i class="fa-solid fa-bed"></i>
+                Apartamentos de 1 e 2 dormitórios
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-train"></i>
+                Localização privilegiada próxima ao metrô
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-wallet"></i>
+                Entrada facilitada a partir de R$ 1.000,00
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                Utilize seu FGTS
+            </div>
+            <div class="info-item">
+                <i class="fa-solid fa-train"></i>
+                Ulize até 3 rendas familiares.
+            </div>
+        
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+
+    <!-- CTA FINAL -->
+    <h2 class="title-highlight">
+        <i class="fa-solid fa-comments"></i>
+      Fale agora com um especialista e tire suas dúvidas
+    </h2>
+
+    <a class="whatsapp-btn" 
+       href="https://wa.me/5511981156641?text=Tenho+interesse+no+lançamento+do+Jardim+Marajoara">
+        Falar no WhatsApp
+    </a>
+
+</div>
+
+<!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+    new Swiper('.swiper', {
+        loop: true,
+        pagination: { el: '.swiper-pagination', clickable: true },
+        navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+        autoplay: { delay: 3000 },
+        speed: 700,
+    });
+</script>
+
+</body>
+</html>
+
